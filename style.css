@@ -227,3 +227,11 @@
     }
 }
 /*-----sec2----*/
+.sec2-head{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 46px;
+    line-height: 1.6;
+}
