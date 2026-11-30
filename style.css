@@ -813,3 +813,84 @@
         display: none;
     }
 }
+/*-------------sec6-------------*/
+.section6 {
+    max-width: 1200px;
+    margin: 90px auto 0;
+    padding: 0 24px;
+}
+
+.sec6-head {
+    text-align: center;
+    font-size: 46px;
+    line-height: 1.25;
+    font-weight: 600;
+    color: #22253B;
+    margin-bottom: 50px;
+}
+
+.sec6-list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.price-item {
+    width: 31%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.price-icon {
+    width: 64px;
+    height: 64px;
+    display: block;
+}
+
+.price-text {
+    font-size: 15px;
+    line-height: 1.45;
+    color: #22253B;
+}
+
+@media (max-width: 500px) {
+    .section6 {
+        margin-top: 60px;
+        padding: 0 20px;
+    }
+
+    .sec6-head {
+        font-size: 28px;
+        margin-bottom: 36px;
+    }
+
+    .sec6-list {
+        flex-direction: column;
+        align-items: center;
+        gap: 36px;
+    }
+
+    .price-item {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 16px;
+    }
+
+    .price-icon {
+        width: 68px;
+        height: 68px;
+    }
+
+    .price-text {
+        font-size: 15px;
+        line-height: 1.45;
+    }
+
+    .price-text br {
+        display: none;
+    }
+}
