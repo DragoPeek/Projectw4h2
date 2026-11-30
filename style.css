@@ -352,3 +352,18 @@
         display: none;
     }
 }
+/*--------------------sec3----------*/
+.section3 {
+    max-width: 1200px;
+    margin: 95px auto 0;
+    padding: 0 24px;
+}
+
+.sec3-head {
+    text-align: center;
+    font-size: 46px;
+    line-height: 1.25;
+    font-weight: 600;
+    color: #22253B;
+    margin-bottom: 45px;
+}
